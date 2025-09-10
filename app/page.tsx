@@ -7,7 +7,7 @@ export default function Page() {
  const { t } = useTranslation();
 
   return (
-    <main>
+    <main className="min-h-screen">
       <h1 className="text-3xl font-bold">{t("welcome")}</h1>
     </main>
   );

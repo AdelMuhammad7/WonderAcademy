@@ -9,8 +9,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-backgroundHeader: var(--backgroundHeader);
+  --color-forgroundHeader: var(--forgroundHeader);
 }
 
 /* @media (prefers-color-scheme: dark) {
@@ -23,36 +23,50 @@
 :root[data-theme="light"] {
   --background: #ffffff;
   --foreground: #000000;
+  --backgroundHeader : blue;
+  --forgroundHeader : gold;
 }
 
 :root[data-theme="dark"] {
   --background: #0a0a0a;
   --foreground: #ededed;
+  --backgroundHeader : blue;
+  --forgroundHeader : gold;
 }
 
 :root[data-theme="cupcake"] {
-  --background: #db171720;
-  --foreground: rgb(20, 20, 212);
+  --background: #991930;
+  --foreground: #131b22;
+  --backgroundHeader : blue;
+  --forgroundHeader : gold;
 }
 
 :root[data-theme="corporate"] {
-  --background: #1cdd1620;
-  --foreground: rgb(37, 37, 73);
+  --background: #292d31;
+  --foreground: #292;
+  --backgroundHeader : blue;
+  --forgroundHeader : gold;  
 }
 
 :root[data-theme="synthwave"] {
-  --background: #3700ff20;
-  --foreground: rgb(255, 255, 255);
+  --background: #dc5f00;
+  --foreground: #9fd700;
+  --backgroundHeader : blue;
+  --forgroundHeader : gold;
 }
 
 :root[data-theme="forest"] {
   --background: #5638ff20;
   --foreground: rgb(37, 37, 73);
+  --backgroundHeader : blue;
+  --forgroundHeader : gold;
 }
 
 :root[data-theme="dracula"] {
   --background: #c2a83620;
   --foreground: rgb(179, 47, 119);
+  --backgroundHeader : blue;
+  --forgroundHeader : gold;
 }
 
 
