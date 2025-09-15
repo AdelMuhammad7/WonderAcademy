@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({
+  
   children,
 }: {
   children: React.ReactNode;
@@ -17,7 +18,7 @@ export default function RootLayout({
   return (
     <html lang="en" data-theme="cupcake">
       <body>
-        <Providers>
+        <Providers >
           <Navbar />
           {children}
           <Footer />
